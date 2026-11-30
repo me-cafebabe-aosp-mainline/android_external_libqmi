@@ -58,6 +58,8 @@ local_deps = ["libhelpers_dep_defaults"]
 
 cc_binary {
     name: "qmicli",
+    vendor: true,
+    vendor_available: false,
     defaults: [
         "libhelpers_dep_defaults",
         "libqmi_defaults",

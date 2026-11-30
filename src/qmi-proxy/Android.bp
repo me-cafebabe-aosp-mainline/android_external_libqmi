@@ -3,6 +3,8 @@
 
 cc_binary {
     name: "qmi-proxy",
+    vendor: true,
+    vendor_available: false,
     defaults: [
         "libqmi_defaults",
         "libqmi_libqmi_glib_dep_defaults",
